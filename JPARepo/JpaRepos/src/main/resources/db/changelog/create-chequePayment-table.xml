@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="createChequePaymentTable" author="AmitAK2">
+        <sql>
+            CREATE TABLE cheque_payment (
+            id INT PRIMARY KEY NOT NULL,
+            cheque_number INT ,
+            fbo_account_id INT,
+            vendor_account_id INT,
+            vendor_name VARCHAR(255),
+            amount DOUBLE,
+            status VARCHAR(255),
+            created_at TIMESTAMP,
+            updated_at TIMESTAMP,
+            payment_ref_id INT
+            );
+        </sql>
+    </changeSet>
+
+
+</databaseChangeLog>

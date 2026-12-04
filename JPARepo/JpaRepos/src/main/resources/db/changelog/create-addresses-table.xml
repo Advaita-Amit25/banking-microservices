@@ -1,0 +1,23 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="createAddressesTable" author="AmitSaini">
+        <sql>
+            CREATE TABLE addresses (
+            id INT NOT NULL AUTO_INCREMENT,
+            address_line1 VARCHAR(255),
+            address_line2 VARCHAR(255),
+            city VARCHAR(255),
+            state VARCHAR(255),
+            zip VARCHAR(255),
+            country VARCHAR(255),
+            created_at TIMESTAMP,
+            updated_at TIMESTAMP,
+            PRIMARY KEY (id)
+            );
+        </sql>
+    </changeSet>
+</databaseChangeLog>

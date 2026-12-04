@@ -1,0 +1,12 @@
+target/
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+*.log
+.env
+*.class
+node_modules/
+bin/

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="createCustomerTable" author="your_author_name">
+        <sql>
+            CREATE TABLE bank_accounts (
+            id INT PRIMARY KEY NOT NULL,
+            account_number VARCHAR(255),
+            routing_number VARCHAR(255),
+            bank_name VARCHAR(255),
+            created_at TIMESTAMP,
+            updated_at TIMESTAMP
+            );
+        </sql>
+    </changeSet>
+
+</databaseChangeLog>

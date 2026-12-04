@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+
+<!--    <changeSet id="createPaymentTable" author="payment table ">-->
+<!--        <sql>-->
+<!--            CREATE TABLE payment (-->
+<!--            id INT PRIMARY KEY NOT NULL,-->
+<!--            customer_id INT,-->
+<!--            vendor_number INT,-->
+<!--            amount DOUBLE,-->
+<!--            payment_type VARCHAR(255),-->
+<!--            status VARCHAR(255),-->
+<!--            invoices INT,-->
+<!--            created_at TIMESTAMP,-->
+<!--            updated_at TIMESTAMP-->
+<!--            );-->
+<!--        </sql>-->
+<!--    </changeSet>-->
+<!--    <changeSet id="table" author="J">-->
+<!--        <addColumn tableName="payment">-->
+<!--            <column name="invoices" type="INT"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+
+
+
+</databaseChangeLog>

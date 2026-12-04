@@ -1,0 +1,31 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="createTemplateTable3" author="template Table">
+        <sql>
+            CREATE TABLE email_templates (
+            id INT PRIMARY KEY NOT NULL,
+            template_type VARCHAR(255),
+            template_body VARCHAR(255)
+            );
+        </sql>
+    </changeSet>
+
+    <changeSet id="insertEmailTemplates" author="yourName1">
+        <sql>
+            INSERT INTO email_templates (id,template_type, template_body)
+            VALUES (1,'ACH', 'Your Payment of id %d of amount %f, ACH Transaction done Successfully');
+        </sql>
+    </changeSet>
+
+    <changeSet id="insertSecondEmailTemplate" author="yourName2">
+        <!-- Insert the second row -->
+        <sql>
+            INSERT INTO email_templates (id,template_type, template_body)
+            VALUES (2,'CHEQUE', 'Your Payment of id %d of amount %f, CHEQUE Transaction done Successfully');
+        </sql>
+    </changeSet>
+</databaseChangeLog>

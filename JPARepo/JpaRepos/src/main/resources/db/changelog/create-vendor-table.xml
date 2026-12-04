@@ -1,0 +1,23 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="createVendorTable" author="AmitSaini">
+        <sql>
+            CREATE TABLE vendor (
+            id INT PRIMARY KEY NOT NULL,
+            vendor_number INT,
+            name VARCHAR(255),
+            phone INT,
+            email VARCHAR(255),
+            payment_type VARCHAR(255),
+            created_at TIMESTAMP,
+            updated_at TIMESTAMP,
+            address_id INT,
+            account_id INT
+            );
+        </sql>
+    </changeSet>
+</databaseChangeLog>

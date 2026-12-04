@@ -1,0 +1,5 @@
+FBO AccountNumber,VENDOR AccountNumber,FBO RoutingNumber,Vendor RoutingNumber,Amount,VendorBankName,PaymentRefId
+81,Account@123,666,Routing@123,500.0,Bank of America,0
+81,Account@123,666,Routing@123,600.0,Bank of America,0
+81,Account@123,666,Routing@123,420.0,Bank of America,10234
+81,Account@123,666,Routing@123,7161.0,Bank of America,10237
