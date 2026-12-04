@@ -19,7 +19,14 @@ public class PaymentService {
     private final PaymentRepository paymentRepository;
     private final EmailService emailService;
     private final TemplateRepository templateRepository;
-    private static final String FILE_CONTENT = "C:\\Users\\amitsaini01\\Downloads\\Work anniversary card.pdf";
+	@Value("${notification.recipient}")
+	private String recipient;
+
+	@Value("${notification.cc:}")
+	private String[] cc;
+
+	@Value("${notification.attachment:}")
+	private String attachmentPath;
 
     @Autowired
     public PaymentService(PaymentRepository paymentRepository, EmailService emailService, TemplateRepository templateRepository) {
@@ -43,12 +50,11 @@ public class PaymentService {
 
             }
 
-            String[] cc = {"kumaramit640690@gmail.com", "amitsainipanki@gmail.com"};
             EmailTemplates emailTemplates = new EmailTemplates();
             int id = payment.getId();
             double amount = payment.getAmount();
             String formattedString = String.format(body, id, amount);
-            emailService.sendMail(FILE_CONTENT, "amitsaini25112000@gmail.com", cc, "Transaction alert!", formattedString);
+            emailService.sendMail(attachmentPath, recipient, cc, "Transaction alert!", formattedString);
             emailTemplates.setTemplateBody(formattedString);
 
         } else {

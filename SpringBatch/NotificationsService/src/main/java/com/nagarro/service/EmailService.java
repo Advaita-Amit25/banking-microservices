@@ -31,8 +31,9 @@ public class EmailService {
             mimeMessageHelper.setCc(cc);
             mimeMessageHelper.setSubject(subject);
             mimeMessageHelper.setText(body);
-            FileSystemResource file = new FileSystemResource(new File(pathToAttachment));
-            mimeMessageHelper.addAttachment("Invoice", file);
+            if (pathToAttachment != null && !pathToAttachment.isBlank()) {
+                mimeMessageHelper.addAttachment("Invoice", new FileSystemResource(new File(pathToAttachment)));
+            }
             javaMailSender.send(mimeMessage);
 
             return "Mail Sent Successfully";
